@@ -1,0 +1,322 @@
+:root {
+    --primary-color: #0d6efd;
+    --secondary-color: #212529;
+    --accent-color: #198754;
+    --light-bg: #f8f9fa;
+    --dark-bg: #121212;
+    --text-color: #212529;
+    --card-bg: #ffffff;
+    --border-radius: 12px;
+    --transition-speed: 0.3s ease;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.7;
+    color: var(--text-color);
+    background: #ffffff;
+    transition: background var(--transition-speed),
+                color var(--transition-speed);
+}
+
+.section-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    position: relative;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 70%;
+    height: 4px;
+    background: var(--primary-color);
+    margin-top: 8px;
+    border-radius: 20px;
+}
+
+.hero-section {
+    padding: 120px 20px;
+    background: linear-gradient(
+        135deg,
+        #0d6efd,
+        #3f8cff
+    );
+    color: white;
+}
+
+.hero-section h1 {
+    animation: fadeInDown 1s ease;
+}
+
+.hero-section p {
+    animation: fadeInUp 1.2s ease;
+}
+
+/* design of the navabr*/
+
+.navbar {
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.navbar-brand {
+    letter-spacing: 0.5px;
+}
+
+.nav-link {
+    transition: color 0.25s ease;
+}
+
+.nav-link:hover {
+    color: #9ec5fe !important;
+}
+
+.card {
+    border: none;
+    border-radius: var(--border-radius);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+/* design for fullstakc section*/
+
+.stack-box {
+    background: white;
+    padding: 25px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.stack-box:hover {
+    transform: scale(1.04);
+}
+
+.stack-box h5 {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.table {
+    margin-top: 1rem;
+}
+
+.table th {
+    background: var(--primary-color);
+    color: white;
+}
+
+.css-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,
+    minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.css-card {
+    background: white;
+    padding: 35px;
+    border-radius: var(--border-radius);
+    text-align: center;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+.css-card:hover {
+    background: var(--primary-color);
+    color: white;
+    transform: translateY(-8px);
+}
+
+/* buttond effect to apply*/
+
+.hover-demo {
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.hover-demo:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 18px rgba(25,135,84,0.3);
+}
+
+.form-control {
+    border-radius: 10px;
+}
+
+.form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 8px rgba(13,110,253,0.25);
+}
+
+#counterValue {
+    font-size: 4rem;
+    font-weight: bold;
+    color: var(--primary-color);
+    margin: 20px 0;
+}
+
+#messageBox {
+    resize: none;
+}
+
+footer {
+    margin-top: 0;
+}
+
+footer p {
+    font-size: 0.95rem;
+}
+
+.dark-mode {
+    background: var(--dark-bg);
+    color: #f1f1f1;
+}
+
+.dark-mode .card,
+.dark-mode .stack-box,
+.dark-mode .css-card {
+    background: #1e1e1e;
+    color: #f1f1f1;
+}
+
+.dark-mode .bg-light {
+    background: #181818 !important;
+}
+
+.dark-mode .table {
+    color: white;
+}
+
+.dark-mode .table th {
+    background: #0d6efd;
+}
+
+.dark-mode .form-control {
+    background: #2c2c2c;
+    color: white;
+    border-color: #444;
+}
+
+.dark-mode .form-control::placeholder {
+    color: #b5b5b5;
+}
+
+.dark-mode .section-title {
+    color: white;
+}
+
+/* light animations for experience */
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* code for responsiveness */
+
+@media (max-width: 992px) {
+
+    .hero-section {
+        padding: 90px 20px;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .hero-section h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-section {
+        padding: 70px 15px;
+    }
+
+    #counterValue {
+        font-size: 3rem;
+    }
+
+    .css-card {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .section-title {
+        font-size: 1.5rem;
+    }
+
+    .hero-section h1 {
+        font-size: 1.8rem;
+    }
+
+    .card-body {
+        padding: 1rem;
+    }
+}
+
+/* tried to apply somme more animations */
+
+.hidden {
+    opacity: 0;
+    transform: translateY(30px);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.nav-link.active {
+    color: #ffffff !important;
+    font-weight: 700;
+    border-bottom: 2px solid #ffffff;
+}
